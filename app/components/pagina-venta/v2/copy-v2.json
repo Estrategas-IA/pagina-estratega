@@ -1,0 +1,635 @@
+{
+  "es": {
+    "nav": { "caminos": "Caminos", "formatos": "Qué vas a crear", "sistema": "Reventa", "equipo": "Tu equipo", "accesos": "Accesos", "aria": "Secciones" },
+    "ingresar": "Quiero ingresar",
+    "extra": { "puntos": "Ir a la tarjeta {x} de {n}", "verTodo": "Ver todo lo que incluye", "verMenos": "Ver menos", "verDetalle": "Ver detalle", "cerrar": "Cerrar", "incluye": "Qué incluye", "compra": "Tu compra" },
+    "llegaPronto": "Llega pronto",
+    "hero": {
+      "tag": "Un sistema para crear y vender con IA",
+      "h1a": "ANUNCIOS CON IA",
+      "h1b": "que parecen de agencia.",
+      "hechos": "Hechos por ti.",
+      "lead": "Aprende a crear anuncios con IA que venden: videos, imágenes y carruseles. Sin cámara y sin editores difíciles. Y si quieres, conviértelo en tu negocio.",
+      "chips": ["Crea los anuncios de tu marca", "Véndelos como freelancer", "Revende el Acceso Creador: **100 %** para ti", "Revende el Acceso Estratega: **50 %** para ti"],
+      "ver": "Ver lo que vas a crear",
+      "whatsapp": "Si sabes escribir un mensaje de WhatsApp, puedes hacerlo.",
+      "checks": ["Pago único", "Acceso de por vida", "Actualizaciones incluidas", "Español, inglés y portugués"],
+      "stickers": ["pruébalo conmigo", "esto lo cambió todo", "spoiler: sí funciona"],
+      "cinta": ["Persona con producto", "Mismo guion, otra persona", "Anuncio animado", "Reseña", "Imagen que vende", "Carrusel", "Unboxing y demostración", "Narrador con demo de pantalla", "Podcast", "Antes y después"]
+    },
+    "caminos": {
+      "eb": "No es un curso. Es un sistema.",
+      "h2": "Una sola compra. *Cuatro caminos para crecer.*",
+      "hint": "Desliza para ver los 4 caminos →",
+      "lead": "Otros te enseñan a usar la IA para hacer anuncios. Aquí aprendes el oficio y además tienes una ruta clara para convertirlo en ingresos. Tú eliges hasta dónde llegas.",
+      "cards": [
+        { "h": "Crea para tu propia marca", "p": "Haz los anuncios de tu negocio con calidad de agencia, sin pagar agencia ni salir en cámara.", "tag": "Acceso Creador" },
+        { "h": "Trabaja como freelancer", "p": "Las tiendas online y los negocios necesitan anuncios nuevos cada semana. Tú sabes hacerlos, con portafolio y certificado.", "tag": "Acceso Creador" },
+        { "h": "Revende el Acceso Creador", "p": "Te quedas con el 100 % de cada venta. Te damos la página de venta, la ruta y los agentes.", "tag": "Con el Acceso Estratega" },
+        { "h": "Revende el Acceso Estratega", "p": "Te quedas con el 50 % de cada venta, con la misma ruta y los mismos agentes.", "tag": "Con el Acceso Estratega" }
+      ]
+    },
+    "formatos": {
+      "eb": "Todo lo que vas a saber crear",
+      "h2": "Videos, imágenes y carruseles. *Todo con IA.*",
+      "lead": "Cada formato que ves aquí se hace con el método que vas a aprender. Mismo proceso, mismas herramientas, mismo equipo de IA.",
+      "pronto": "La academia sigue creciendo: lo que llega pronto viene incluido, sin pagar más.",
+      "videos": "Videos",
+      "items": ["Persona con producto", "Mismo guion, otra persona", "Anuncio animado", "Reseña", "Narrador con demo", "Unboxing y demostración"],
+      "hint": "Desliza para ver más →",
+      "imagen": "Imagen que vende",
+      "imagenP": "Una sola imagen que detiene el scroll y vende. Perfecta para probar ideas rápido y barato.",
+      "carrusel": "Carrusel",
+      "carruselP": "Una historia que se desliza: cada imagen lleva a la siguiente hasta la compra."
+    },
+    "ba": {
+      "eb": "Antes y después",
+      "h2": "El mismo anuncio, *antes y después de editar.*",
+      "antes": "Sin editar · 40 s",
+      "antesP": "Clips sueltos de la IA, sin subtítulos ni ritmo.",
+      "metodo": "Con el método",
+      "despues": "Editado · 27 s",
+      "despuesP": "Cortes, subtítulos, sonido y música. Listo para vender.",
+      "antesAria": "El anuncio sin editar",
+      "despuesAria": "El mismo anuncio, editado"
+    },
+    "paraTi": {
+      "eb": "¿Te ves aquí?",
+      "h2": "Es para ti si *te reconoces en alguna.*",
+      "items": [
+        { "h": "Tienes una tienda online o vendes por Instagram", "p": "Haz tus propios anuncios sin pagar agencia ni creadores de contenido." },
+        { "h": "Eres community manager o tienes una agencia pequeña", "p": "Suma un servicio nuevo para los clientes que ya tienes." },
+        { "h": "Quieres venderles a negocios de tu ciudad", "p": "Restaurantes, clínicas, inmobiliarias y gimnasios necesitan anuncios cada mes." },
+        { "h": "Vendes cursos o productos digitales", "p": "Crea los anuncios de lo que ya vendes." },
+        { "h": "Trabajas en marketing en una empresa", "p": "Conviértete en la persona que sabe hacer anuncios con IA y crece en tu trabajo." },
+        { "h": "Buscas un ingreso extra desde casa", "p": "Con tu propio horario, a tu ritmo." }
+      ]
+    },
+    "perseguir": {
+      "eb": "Vender sin perseguir a nadie",
+      "h2": "Aquí no persigues clientes. *Haces que lleguen a ti.*",
+      "lead": "Te enseñamos a usar el contenido de tus redes para atraer visitas y gente a la que le guste lo que haces. Pero nuestro foco es otro: que vendas como venden las marcas que crecen, con anuncios pagados que convierten.",
+      "olvida": "Olvídate de",
+      "tachados": ["Tocar puertas y perseguir clientes", "Escribirles a tus conocidos para venderles", "Publicar todos los días esperando que alguien compre"],
+      "panel": "Cómo venden las marcas que crecen",
+      "sticker": "Clientes que llegan solos",
+      "pasos": [{ "h": "Tu anuncio", "p": "atrae a las personas correctas." }, { "h": "Tu página de venta", "p": "las convence." }, { "h": "La venta", "p": "llega a ti." }],
+      "cierre": "Un buen anuncio solo no basta: si la página no comunica bien, el cliente se va. Por eso te llevas las dos cosas: aprendes a crear anuncios que convierten y recibes una página de venta lista."
+    },
+    "sistema": {
+      "eb": "Lo que nadie más te da",
+      "h2": "Un producto que vale por sí solo. *Y una ruta para venderlo.*",
+      "lead": "Muchos cursos con derecho de reventa se compran solo por la idea de ganar dinero, y lo que enseñan es superficial. Aquí aprendes dos habilidades de alto valor de verdad, y la reventa es la ruta que se suma encima.",
+      "tipica": "Reventa típica: un curso superficial y \"vende esto\"",
+      "nuestra": "Estrategas IA: dos oficios reales + la ruta + los agentes que la montan contigo",
+      "c100": "de cada Acceso Creador que vendas",
+      "c50": "de cada Acceso Estratega que vendas",
+      "ruta": "Tu ruta de reventa, paso a paso",
+      "pasos": [
+        { "h": "Tu página de venta, en 3 pasos", "p": "No compras dominio ni diseñas nada. La activas desde la academia: eliges tu nombre, tu paleta de colores y listo para vender.", "orden": "“Activar mi página” · 3 pasos, sin código" },
+        { "h": "Tu medidor de ventas, en un minuto", "p": "Pegas el ID de tu Pixel de Meta en la academia y tu página empieza a medir quién la visita y quién hace clic para comprar.", "orden": "“Conectar mi Pixel” · copiar, pegar y guardar" },
+        { "h": "Tus campañas, armadas", "p": "Dani arma tus campañas en Instagram y Facebook con los anuncios que ya sabes crear.", "orden": "“Dani, arma mi campaña de lanzamiento.”" },
+        { "h": "Tu kit de marketing", "p": "Estrategias escritas según tu momento, contenido para tus redes y cómo conseguir tus ventas y tus clientes.", "orden": "“¿Qué publico esta semana?”" },
+        { "h": "Medir y crecer", "p": "Revisas tus números con Dani y decides qué anuncio impulsar.", "orden": "“¿Qué anuncio impulso esta semana?”" }
+      ]
+    },
+    "editores": {
+      "eb": "Sin editores difíciles",
+      "h2": "Se crea con IA. Se edita con IA. *Tú solo das las órdenes.*",
+      "lead": "No vas a pasar meses aprendiendo programas de edición. Le hablas a tu agente como le hablarías a un editor, y él arma el anuncio: cortes, subtítulos, efectos, sonido y música.",
+      "tachados": ["Adobe After Effects", "Premiere Pro", "CapCut", "Terminal y comandos", "Salir en cámara"],
+      "dificil": "El camino difícil",
+      "dificilItems": ["Meses de tutoriales de After Effects, Premiere o CapCut", "Pagarle a un editor por cada versión del anuncio", "Grabarte, conseguir actores o montar un set", "Cada cambio pequeño te cuesta horas"],
+      "con": "Con Estrategas IA",
+      "conItems": ["Escribes lo que quieres y tu agente lo crea", "Ariel, tu editor con IA, arma el video final por ti", "Personas creadas con IA: nadie sale en cámara", "¿Otra versión? La pides en un mensaje"],
+      "orden": "Ariel, súbele la música, acorta el inicio a 2 segundos y pon subtítulos [estilo de la marca]."
+    },
+    "equipo": {
+      "eb": "Tu equipo de IA",
+      "h2": "No lo haces sin ayuda. *Tienes un equipo que trabaja contigo.*",
+      "hint": "Desliza para conocer a tu equipo →",
+      "lead": "Cada agente es un experto entrenado con nuestro método. Les hablas en tu idioma, como a un compañero de trabajo, y cada uno hace su parte del anuncio.",
+      "dato": "Con la idea clara, tu anuncio en",
+      "min": "min",
+      "datoP": "Depende de cuánto quieras detallar la edición.",
+      "agentes": [
+        { "n": "Alex", "rol": "Estratega creativo", "p": "Le cuentas qué vendes y encuentra qué decir para que te compren. Escribe el guion.", "orden": "“Dame 3 ideas de venta para mi crema.”" },
+        { "n": "Sam", "rol": "Director de imagen", "p": "Crea a la persona de tu anuncio, el producto y cada escena. Sin cámaras ni actores.", "orden": "“Crea la persona y las escenas de este guion.”" },
+        { "n": "Noa", "rol": "Director de animación", "p": "Para anuncios sin personas: textos que se mueven, pantallas y animación con estilo de marca.", "orden": "“Hazlo animado, con los colores de mi marca.”" },
+        { "n": "Ariel", "rol": "Editor de video", "p": "Junta todo y arma el video final: ritmo, subtítulos, efectos, sonido y música.", "orden": "“Acorta el inicio a 2 segundos.”" },
+        { "n": "Dani", "rol": "Experto en campañas", "p": "Sube tus anuncios a Instagram y Facebook, los prueba y te dice cuál impulsar.", "orden": "“¿Qué anuncio impulso esta semana?”" }
+      ],
+      "tag": "Acceso Estratega"
+    },
+    "costo": {
+      "eb": "Sin letra pequeña",
+      "h2": "Lo que pagas aparte, *te lo decimos desde ya.*",
+      "lead": "Calidad de agencia sin pagarle a una agencia. En cada clase te mostramos cuánto vas a gastar antes de generar, para que nunca haya sorpresas.",
+      "pills": ["Sin set", "Sin cámara", "Sin actores"],
+      "cuesta": "Un anuncio te cuesta",
+      "cifra": "5–7",
+      "usd": "USD",
+      "filas": [
+        { "k": "Créditos para imágenes y videos con IA", "v": "5–7 USD por anuncio" },
+        { "k": "Voces con IA", "v": "Incluidas al crear en Google Flow" },
+        { "k": "Voces para anuncios sin personas (ElevenLabs)", "v": "Desde 5 USD al mes" },
+        { "k": "Tu equipo de agentes", "v": "Tu plan de Claude" }
+      ]
+    },
+    "todo": {
+      "eb": "Todo lo que te llevas",
+      "h2": "Un equipo completo, un oficio *y un negocio listo para arrancar.*",
+      "lead": "Un estratega, un director de imagen, un animador, un editor y un experto en campañas. Normalmente son cinco personas a sueldo. Aquí son tu equipo de IA y vienen incluidos (Dani, en el Acceso Estratega).",
+      "creador": "Acceso Creador · crear",
+      "creadorItems": [
+        { "h": "Academia Acceso Creador completa", "p": "Desde cero: videos con personas creadas con IA, anuncios animados, imágenes que venden y carruseles. Más formatos llegan pronto, incluidos." },
+        { "h": "Tu equipo de IA: Alex, Sam, Noa y Ariel", "p": "Estrategia, imágenes, animación y edición. Trabajan para ti, sin sueldo." },
+        { "h": "Edición sin tocar una tecla", "p": "Sin After Effects, Premiere ni CapCut." },
+        { "h": "Biblioteca de instrucciones listas y catálogo de efectos", "p": "Copias, pegas y adaptas a tu producto." },
+        { "h": "Bonus \"Ojo de Director\"", "p": "Los errores que delatan un anuncio hecho con IA, y cómo evitarlos." },
+        { "h": "Bonus \"Tu primer cliente en 14 días\"", "p": "Cuánto cobrar y cómo conseguir tu primer cliente para empezar a trabajar como freelancer." },
+        { "h": "Portafolio de freelancer con tu nombre", "p": "Al certificarte, para mostrarlo a tus clientes." },
+        { "h": "Certificado y comunidad", "p": "Aprende junto a otras personas que están creando." },
+        { "h": "Acceso de por vida y actualizaciones", "p": "Cada clase nueva que salga es tuya." }
+      ],
+      "estratega": "Acceso Estratega · crear y vender",
+      "estrategaItems": [
+        { "h": "Academia Acceso Creador completa", "p": "Todo lo de la izquierda: aprendes a crear los anuncios que venden." },
+        { "h": "Academia Estratega: 6 módulos", "p": "Vende con anuncios en Instagram y Facebook. TikTok y Google, próximamente." },
+        { "h": "Dani, tu experto en campañas con IA", "p": "Lanza, mide e impulsa tus campañas contigo." },
+        { "h": "Revende el Acceso Creador: 100 % de cada venta", "p": "Con la página de venta que te damos." },
+        { "h": "Revende el Acceso Estratega: 50 % de cada venta", "p": "Con la misma página, la ruta y los agentes." },
+        { "h": "Página de venta lista para usar", "p": "Una web así te costaría desde 125 hasta más de 1.500 USD." },
+        { "h": "Ruta de reventa paso a paso", "p": "Página, medidor de ventas, campañas y crecimiento." },
+        { "h": "Bonus \"Banco de 60 ideas de venta\"", "p": "60 formas de presentar un producto, y una guía para vender Estrategas IA." },
+        { "h": "Kit de Marketing y \"Tus Ventas y Tus Clientes\"", "p": "Estrategias escritas según tu momento." }
+      ],
+      "remate": "El Estratega trae todo el Creador, *y además te enseña a vender.*",
+      "remateP": "Los mismos anuncios que aprendes a crear te sirven para vender Estrategas IA. Por eso te conviene más: lo recuperas con solo 2 ventas del Acceso Creador."
+    },
+    "accesos": {
+      "h2": "Elige tu *acceso.*",
+      "tira": "Todo esto se hizo con el método.",
+      "tiraP": "Ver los anuncios otra vez",
+      "creador": "Acceso Creador · crear",
+      "unico": "pago único",
+      "creadorLead": "Domina el oficio de crear anuncios con IA que venden.",
+      "creadorItems": ["Academia Acceso Creador completa", "Equipo de IA: Alex, Sam, Noa y Ariel", "Bonus Ojo de Director y Tu primer cliente en 14 días", "Portafolio, certificado y comunidad", "Acceso de por vida y actualizaciones"],
+      "creadorNota": "Pensado para que lo recuperes con tus primeros clientes.",
+      "creadorCta": "Quiero ser Creador",
+      "estratega": "Acceso Estratega · crear y vender",
+      "sello": "El más completo",
+      "ahorro": "−{ahorro} de lanzamiento",
+      "solo": "Revende: 100 % de cada Creador y 50 % de cada Estratega",
+      "despues": "Cuando lleguemos a los 1.000 Estrategas, el precio sube a {normal}.",
+      "soloPromo": "Descuento de {ahorro} solo para los primeros 1.000 Estrategas",
+      "estrategaItems": ["**Academia Acceso Creador completa**", "Academia Estratega: 6 módulos para vender", "Dani, tu experto en campañas", "Revende el Creador: 100 % de cada venta", "Revende el Estratega: 50 % de cada venta", "Página de venta, ruta de reventa y Kit de Marketing", "Banco de 60 ideas de venta"],
+      "estrategaNota": "Lo recuperas con solo 2 ventas del Acceso Creador.",
+      "estrategaCta": "Quiero ser Estratega",
+      "garantias": ["Pago único", "Acceso de por vida", "Actualizaciones incluidas"]
+    },
+    "faq": {
+      "h2": "Preguntas *frecuentes*",
+      "items": [
+        { "q": "¿Necesito saber de IA, de edición o de tecnología?", "a": "No. Empiezas desde cero. Si sabes escribir un mensaje de WhatsApp, puedes darle instrucciones a tu equipo de IA." },
+        { "q": "¿Tengo que salir en cámara?", "a": "No. Las personas de tus anuncios las creas con IA." },
+        { "q": "¿Tengo que aprender After Effects, Premiere o CapCut?", "a": "No. Los videos se crean y se editan con IA. Tú solo das las órdenes." },
+        { "q": "¿Qué voy a saber crear?", "a": "Hoy: videos con personas creadas con IA, anuncios animados, imágenes que venden y carruseles. Llegan pronto, incluidos: reseñas y más formatos." },
+        { "q": "¿Cuánto tardo en hacer un anuncio?", "a": "Con la idea clara, unos 30 minutos. Depende de cuánto quieras detallar la edición." },
+        { "q": "¿Qué tengo que pagar aparte?", "a": "Los créditos de IA (5 a 7 USD por anuncio), tu plan de Claude para los agentes y, si haces anuncios sin personas, ElevenLabs desde 5 USD al mes." },
+        { "q": "¿En qué idiomas está?", "a": "Español, inglés y portugués. Es 100 % en línea y a tu ritmo." },
+        { "q": "¿Y si la IA cambia?", "a": "Te llevas las actualizaciones de por vida: cada clase nueva que salga es tuya." },
+        { "q": "¿Qué diferencia hay entre los dos accesos?", "a": "El Creador te enseña a crear anuncios. El Estratega incluye toda la Academia Creador y suma cómo venderlos con anuncios en Instagram y Facebook, más la ruta para revender." },
+        { "q": "¿Cómo funciona la reventa?", "a": "Todos los Estrategas pueden revender. Vendes el Acceso Creador con la página que te damos y te quedas con el 100 %. Si vendes el Acceso Estratega, te quedas con el 50 %." }
+      ]
+    },
+    "cierre": {
+      "h2": "Aprende dos oficios. *Conviértelos en tu negocio.*",
+      "p": "Crear anuncios con IA y venderlos. Para tu marca, para tus clientes o revendiendo Estrategas IA."
+    },
+    "pie": { "idiomas": "ES · EN · PT", "copy": "© {year} Estrategas IA", "priv": "Privacidad", "terms": "Términos" },
+    "mcta": { "desde": "Desde {creador}", "sub": "Pago único · de por vida" }
+  },
+  "en": {
+    "nav": { "caminos": "Paths", "formatos": "What you'll create", "sistema": "Resale", "equipo": "Your team", "accesos": "Access", "aria": "Sections" },
+    "ingresar": "I want in",
+    "extra": { "puntos": "Go to card {x} of {n}", "verTodo": "See everything included", "verMenos": "See less", "verDetalle": "See details", "cerrar": "Close", "incluye": "What's included", "compra": "Your purchase" },
+    "llegaPronto": "Coming soon",
+    "hero": {
+      "tag": "A system to create and sell with AI",
+      "h1a": "AI ADS",
+      "h1b": "that look agency-made.",
+      "hechos": "Made by you.",
+      "lead": "Learn to create AI ads that sell: videos, images and carousels. No camera and no complicated editors. And if you want, turn it into your business.",
+      "chips": ["Create the ads for your brand", "Sell them as a freelancer", "Resell Acceso Creador: **100 %** for you", "Resell Acceso Estratega: **50 %** for you"],
+      "ver": "See what you'll create",
+      "whatsapp": "If you can write a WhatsApp message, you can do this.",
+      "checks": ["One-time payment", "Lifetime access", "Updates included", "Spanish, English and Portuguese"],
+      "stickers": ["try it with me", "this changed everything", "spoiler: it works"],
+      "cinta": ["Person with product", "Same script, different person", "Animated ad", "Review", "Image that sells", "Carousel", "Unboxing and demo", "Voiceover with screen demo", "Podcast", "Before and after"]
+    },
+    "caminos": {
+      "eb": "It's not a course. It's a system.",
+      "h2": "One single purchase. *Four paths to grow.*",
+      "hint": "Swipe to see the 4 paths →",
+      "lead": "Others teach you to use AI to make ads. Here you learn the craft and you also get a clear path to turn it into income. You choose how far you go.",
+      "cards": [
+        { "h": "Create for your own brand", "p": "Make your business's ads with agency quality, without paying an agency or getting on camera.", "tag": "Acceso Creador" },
+        { "h": "Work as a freelancer", "p": "Online stores and businesses need new ads every week. You know how to make them, with a portfolio and a certificate.", "tag": "Acceso Creador" },
+        { "h": "Resell Acceso Creador", "p": "You keep 100 % of every sale. We give you the sales page, the path and the agents.", "tag": "With Acceso Estratega" },
+        { "h": "Resell Acceso Estratega", "p": "You keep 50 % of every sale, with the same path and the same agents.", "tag": "With Acceso Estratega" }
+      ]
+    },
+    "formatos": {
+      "eb": "Everything you'll know how to create",
+      "h2": "Videos, images and carousels. *All with AI.*",
+      "lead": "Every format you see here is made with the method you're going to learn. Same process, same tools, same AI team.",
+      "pronto": "The academy keeps growing: what's coming soon is included, at no extra cost.",
+      "videos": "Videos",
+      "items": ["Person with product", "Same script, different person", "Animated ad", "Review", "Voiceover with demo", "Unboxing and demo"],
+      "hint": "Swipe to see more →",
+      "imagen": "Image that sells",
+      "imagenP": "A single image that stops the scroll and sells. Perfect for testing ideas fast and cheap.",
+      "carrusel": "Carousel",
+      "carruselP": "A story you swipe through: each image leads to the next, all the way to the purchase."
+    },
+    "ba": {
+      "eb": "Before and after",
+      "h2": "The same ad, *before and after editing.*",
+      "antes": "Unedited · 40 s",
+      "antesP": "Loose AI clips, with no subtitles or rhythm.",
+      "metodo": "With the method",
+      "despues": "Edited · 27 s",
+      "despuesP": "Cuts, subtitles, sound and music. Ready to sell.",
+      "antesAria": "The unedited ad",
+      "despuesAria": "The same ad, edited"
+    },
+    "paraTi": {
+      "eb": "Do you see yourself here?",
+      "h2": "It's for you if *you recognize yourself in any of these.*",
+      "items": [
+        { "h": "You have an online store or sell on Instagram", "p": "Make your own ads without paying an agency or content creators." },
+        { "h": "You're a community manager or run a small agency", "p": "Add a new service for the clients you already have." },
+        { "h": "You want to sell to businesses in your city", "p": "Restaurants, clinics, real estate agencies and gyms need ads every month." },
+        { "h": "You sell courses or digital products", "p": "Create the ads for what you already sell." },
+        { "h": "You work in marketing at a company", "p": "Become the person who knows how to make AI ads and grow in your job." },
+        { "h": "You're looking for extra income from home", "p": "On your own schedule, at your own pace." }
+      ]
+    },
+    "perseguir": {
+      "eb": "Selling without chasing anyone",
+      "h2": "Here you don't chase clients. *You make them come to you.*",
+      "lead": "We teach you to use your social media content to attract visits and people who like what you do. But our focus is something else: that you sell the way growing brands sell, with paid ads that convert.",
+      "olvida": "Forget about",
+      "tachados": ["Knocking on doors and chasing clients", "Messaging people you know to sell to them", "Posting every day hoping someone buys"],
+      "panel": "How growing brands sell",
+      "sticker": "Clients who come on their own",
+      "pasos": [{ "h": "Your ad", "p": "attracts the right people." }, { "h": "Your sales page", "p": "convinces them." }, { "h": "The sale", "p": "comes to you." }],
+      "cierre": "A good ad alone isn't enough: if the page doesn't communicate well, the customer leaves. That's why you get both: you learn to create ads that convert and you receive a ready-made sales page."
+    },
+    "sistema": {
+      "eb": "What no one else gives you",
+      "h2": "A product that's worth it on its own. *And a path to sell it.*",
+      "lead": "Many courses with resale rights are bought only for the idea of making money, and what they teach is superficial. Here you learn two truly high-value skills, and resale is the path that comes on top.",
+      "tipica": "Typical resale: a superficial course and \"sell this\"",
+      "nuestra": "Estrategas IA: two real crafts + the path + the agents who set it up with you",
+      "c100": "of every Acceso Creador you sell",
+      "c50": "of every Acceso Estratega you sell",
+      "ruta": "Your resale path, step by step",
+      "pasos": [
+        { "h": "Your sales page, in 3 steps", "p": "No domain to buy and nothing to design. You activate it from the academy: pick your name, your color palette and you’re ready to sell.", "orden": "“Activate my page” · 3 steps, no code" },
+        { "h": "Your sales tracker, in one minute", "p": "You paste your Meta Pixel ID in the academy and your page starts measuring who visits it and who clicks to buy.", "orden": "“Connect my Pixel” · copy, paste and save" },
+        { "h": "Your campaigns, built", "p": "Dani builds your campaigns on Instagram and Facebook with the ads you already know how to create.", "orden": "“Dani, build my launch campaign.”" },
+        { "h": "Your marketing kit", "p": "Written strategies for where you are now, content for your social media and how to get your sales and your clients.", "orden": "“What should I post this week?”" },
+        { "h": "Measure and grow", "p": "You review your numbers with Dani and decide which ad to boost.", "orden": "“Which ad should I boost this week?”" }
+      ]
+    },
+    "editores": {
+      "eb": "No complicated editors",
+      "h2": "Created with AI. Edited with AI. *You just give the instructions.*",
+      "lead": "You won't spend months learning editing software. You talk to your agent the way you'd talk to an editor, and it builds the ad: cuts, subtitles, effects, sound and music.",
+      "tachados": ["Adobe After Effects", "Premiere Pro", "CapCut", "Terminal and commands", "Getting on camera"],
+      "dificil": "The hard way",
+      "dificilItems": ["Months of After Effects, Premiere or CapCut tutorials", "Paying an editor for every version of the ad", "Filming yourself, finding actors or building a set", "Every small change costs you hours"],
+      "con": "With Estrategas IA",
+      "conItems": ["You write what you want and your agent creates it", "Ariel, your AI editor, builds the final video for you", "People created with AI: no one gets on camera", "Another version? Ask for it in one message"],
+      "orden": "Ariel, turn up the music, cut the intro to 2 seconds and add subtitles [brand style]."
+    },
+    "equipo": {
+      "eb": "Your AI team",
+      "h2": "You don't do it alone. *You have a team working with you.*",
+      "hint": "Swipe to meet your team →",
+      "lead": "Each agent is an expert trained with our method. You talk to them in your language, like you would to a coworker, and each one does its part of the ad.",
+      "dato": "With a clear idea, your ad in",
+      "min": "min",
+      "datoP": "It depends on how much detail you want in the edit.",
+      "agentes": [
+        { "n": "Alex", "rol": "Creative strategist", "p": "You tell it what you sell and it finds what to say so people buy from you. It writes the script.", "orden": "“Give me 3 sales ideas for my cream.”" },
+        { "n": "Sam", "rol": "Image director", "p": "Creates the person in your ad, the product and every scene. No cameras or actors.", "orden": "“Create the person and the scenes for this script.”" },
+        { "n": "Noa", "rol": "Animation director", "p": "For ads without people: moving text, screens and animation in your brand's style.", "orden": "“Make it animated, with my brand colors.”" },
+        { "n": "Ariel", "rol": "Video editor", "p": "Puts everything together and builds the final video: rhythm, subtitles, effects, sound and music.", "orden": "“Cut the intro to 2 seconds.”" },
+        { "n": "Dani", "rol": "Campaign expert", "p": "Uploads your ads to Instagram and Facebook, tests them and tells you which one to boost.", "orden": "“Which ad should I boost this week?”" }
+      ],
+      "tag": "Acceso Estratega"
+    },
+    "costo": {
+      "eb": "No fine print",
+      "h2": "What you pay separately, *we tell you up front.*",
+      "lead": "Agency quality without paying an agency. In every lesson we show you how much you'll spend before generating, so there are never any surprises.",
+      "pills": ["No set", "No camera", "No actors"],
+      "cuesta": "One ad costs you",
+      "cifra": "5–7",
+      "usd": "USD",
+      "filas": [
+        { "k": "Credits for AI images and videos", "v": "5–7 USD per ad" },
+        { "k": "AI voices", "v": "Included when you create in Google Flow" },
+        { "k": "Voices for ads without people (ElevenLabs)", "v": "From 5 USD a month" },
+        { "k": "Your team of agents", "v": "Your Claude plan" }
+      ]
+    },
+    "todo": {
+      "eb": "Everything you get",
+      "h2": "A full team, a craft *and a business ready to launch.*",
+      "lead": "A strategist, an image director, an animator, an editor and a campaign expert. Normally that's five people on a salary. Here they're your AI team and they're included (Dani, in Acceso Estratega).",
+      "creador": "Acceso Creador · create",
+      "creadorItems": [
+        { "h": "Full Acceso Academia Creador", "p": "From scratch: videos with people created with AI, animated ads, images that sell and carousels. More formats are coming soon, included." },
+        { "h": "Your AI team: Alex, Sam, Noa and Ariel", "p": "Strategy, images, animation and editing. They work for you, with no salary." },
+        { "h": "Editing without touching a key", "p": "No After Effects, Premiere or CapCut." },
+        { "h": "Library of ready-made instructions and effects catalog", "p": "You copy, paste and adapt them to your product." },
+        { "h": "\"Director's Eye\" bonus", "p": "The mistakes that give away an AI-made ad, and how to avoid them." },
+        { "h": "\"Your first client in 14 days\" bonus", "p": "How much to charge and how to land your first client to start working as a freelancer." },
+        { "h": "Freelancer portfolio with your name", "p": "When you get certified, to show your clients." },
+        { "h": "Certificate and community", "p": "Learn alongside other people who are creating." },
+        { "h": "Lifetime access and updates", "p": "Every new lesson that comes out is yours." }
+      ],
+      "estratega": "Acceso Estratega · create and sell",
+      "estrategaItems": [
+        { "h": "Full Acceso Academia Creador", "p": "Everything on the left: you learn to create the ads that sell." },
+        { "h": "Academia Estratega: 6 modules", "p": "Sell with ads on Instagram and Facebook. TikTok and Google, coming soon." },
+        { "h": "Dani, your AI campaign expert", "p": "Launches, measures and boosts your campaigns with you." },
+        { "h": "Resell Acceso Creador: 100 % of every sale", "p": "With the sales page we give you." },
+        { "h": "Resell Acceso Estratega: 50 % of every sale", "p": "With the same page, the path and the agents." },
+        { "h": "Sales page ready to use", "p": "A website like this would cost you from 125 to more than 1,500 USD." },
+        { "h": "Step-by-step resale path", "p": "Page, sales tracker, campaigns and growth." },
+        { "h": "\"Bank of 60 sales ideas\" bonus", "p": "60 ways to present a product, and a guide to selling Estrategas IA." },
+        { "h": "Marketing Kit and \"Your Sales and Your Customers\"", "p": "Written strategies for where you are now." }
+      ],
+      "remate": "Estratega brings all of Creador, *and also teaches you to sell.*",
+      "remateP": "The same ads you learn to create help you sell Estrategas IA. That's why it's the better deal: you earn it back with just 2 Acceso Creador sales."
+    },
+    "accesos": {
+      "h2": "Choose your *access.*",
+      "tira": "All of this was made with the method.",
+      "tiraP": "See the ads again",
+      "creador": "Acceso Creador · create",
+      "unico": "one-time payment",
+      "creadorLead": "Master the craft of creating AI ads that sell.",
+      "creadorItems": ["Full Acceso Academia Creador", "AI team: Alex, Sam, Noa and Ariel", "Director's Eye and Your first client in 14 days bonuses", "Portfolio, certificate and community", "Lifetime access and updates"],
+      "creadorNota": "Designed so you earn it back with your first clients.",
+      "creadorCta": "I want to be a Creador",
+      "estratega": "Acceso Estratega · create and sell",
+      "sello": "The most complete",
+      "ahorro": "−{ahorro} launch discount",
+      "solo": "Resell: 100 % of every Creador and 50 % of every Estratega",
+      "despues": "Once we reach 1,000 Estrategas, the price goes up to {normal}.",
+      "soloPromo": "{ahorro} off only for the first 1,000 Estrategas",
+      "estrategaItems": ["**Full Acceso Academia Creador**", "Academia Estratega: 6 modules to sell", "Dani, your campaign expert", "Resell Creador: 100 % of every sale", "Resell Estratega: 50 % of every sale", "Sales page, resale path and Marketing Kit", "Bank of 60 sales ideas"],
+      "estrategaNota": "You earn it back with just 2 Acceso Creador sales.",
+      "estrategaCta": "I want to be an Estratega",
+      "garantias": ["One-time payment", "Lifetime access", "Updates included"]
+    },
+    "faq": {
+      "h2": "Frequently asked *questions*",
+      "items": [
+        { "q": "Do I need to know about AI, editing or technology?", "a": "No. You start from scratch. If you can write a WhatsApp message, you can give instructions to your AI team." },
+        { "q": "Do I have to get on camera?", "a": "No. You create the people in your ads with AI." },
+        { "q": "Do I have to learn After Effects, Premiere or CapCut?", "a": "No. The videos are created and edited with AI. You just give the instructions." },
+        { "q": "What will I know how to create?", "a": "Today: videos with people created with AI, animated ads, images that sell and carousels. Coming soon, included: reviews and more formats." },
+        { "q": "How long does it take me to make an ad?", "a": "With a clear idea, about 30 minutes. It depends on how much detail you want in the edit." },
+        { "q": "What do I have to pay separately?", "a": "AI credits (5 to 7 USD per ad), your Claude plan for the agents and, if you make ads without people, ElevenLabs from 5 USD a month." },
+        { "q": "What languages is it in?", "a": "Spanish, English and Portuguese. It's 100 % online and at your own pace." },
+        { "q": "What if AI changes?", "a": "You get lifetime updates: every new lesson that comes out is yours." },
+        { "q": "What's the difference between the two access levels?", "a": "Creador teaches you to create ads. Estratega includes the whole Academia Creador and adds how to sell them with ads on Instagram and Facebook, plus the path to resell." },
+        { "q": "How does resale work?", "a": "Every Estratega can resell. You sell Acceso Creador with the page we give you and keep 100 %. If you sell Acceso Estratega, you keep 50 %." }
+      ]
+    },
+    "cierre": {
+      "h2": "Learn two crafts. *Turn them into your business.*",
+      "p": "Create AI ads and sell them. For your brand, for your clients or by reselling Estrategas IA."
+    },
+    "pie": { "idiomas": "ES · EN · PT", "copy": "© {year} Estrategas IA", "priv": "Privacy", "terms": "Terms" },
+    "mcta": { "desde": "From {creador}", "sub": "One-time payment · lifetime" }
+  },
+  "pt": {
+    "nav": { "caminos": "Caminhos", "formatos": "O que você vai criar", "sistema": "Revenda", "equipo": "Sua equipe", "accesos": "Acessos", "aria": "Seções" },
+    "ingresar": "Quero entrar",
+    "extra": { "puntos": "Ir para o cartão {x} de {n}", "verTodo": "Ver tudo o que está incluído", "verMenos": "Ver menos", "verDetalle": "Ver detalhes", "cerrar": "Fechar", "incluye": "O que está incluído", "compra": "Sua compra" },
+    "llegaPronto": "Em breve",
+    "hero": {
+      "tag": "Um sistema para criar e vender com IA",
+      "h1a": "ANÚNCIOS COM IA",
+      "h1b": "que parecem de agência.",
+      "hechos": "Feitos por você.",
+      "lead": "Aprenda a criar anúncios com IA que vendem: vídeos, imagens e carrosséis. Sem câmera e sem editores difíceis. E, se quiser, transforme isso no seu negócio.",
+      "chips": ["Crie os anúncios da sua marca", "Venda-os como freelancer", "Revenda o Acceso Creador: **100 %** para você", "Revenda o Acceso Estratega: **50 %** para você"],
+      "ver": "Ver o que você vai criar",
+      "whatsapp": "Se você sabe escrever uma mensagem de WhatsApp, você consegue.",
+      "checks": ["Pagamento único", "Acesso vitalício", "Atualizações incluídas", "Espanhol, inglês e português"],
+      "stickers": ["testa comigo", "isso mudou tudo", "spoiler: funciona"],
+      "cinta": ["Pessoa com produto", "Mesmo roteiro, outra pessoa", "Anúncio animado", "Resenha", "Imagem que vende", "Carrossel", "Unboxing e demonstração", "Narração com demo de tela", "Podcast", "Antes e depois"]
+    },
+    "caminos": {
+      "eb": "Não é um curso. É um sistema.",
+      "h2": "Uma única compra. *Quatro caminhos para crescer.*",
+      "hint": "Deslize para ver os 4 caminhos →",
+      "lead": "Outros te ensinam a usar a IA para fazer anúncios. Aqui você aprende o ofício e ainda tem um caminho claro para transformá-lo em renda. Você escolhe até onde chega.",
+      "cards": [
+        { "h": "Crie para a sua própria marca", "p": "Faça os anúncios do seu negócio com qualidade de agência, sem pagar agência nem aparecer na câmera.", "tag": "Acceso Creador" },
+        { "h": "Trabalhe como freelancer", "p": "Lojas online e negócios precisam de anúncios novos toda semana. Você sabe fazê-los, com portfólio e certificado.", "tag": "Acceso Creador" },
+        { "h": "Revenda o Acceso Creador", "p": "Você fica com 100 % de cada venda. Nós te damos a página de vendas, o caminho e os agentes.", "tag": "Com o Acceso Estratega" },
+        { "h": "Revenda o Acceso Estratega", "p": "Você fica com 50 % de cada venda, com o mesmo caminho e os mesmos agentes.", "tag": "Com o Acceso Estratega" }
+      ]
+    },
+    "formatos": {
+      "eb": "Tudo o que você vai saber criar",
+      "h2": "Vídeos, imagens e carrosséis. *Tudo com IA.*",
+      "lead": "Cada formato que você vê aqui é feito com o método que você vai aprender. Mesmo processo, mesmas ferramentas, mesma equipe de IA.",
+      "pronto": "A academia continua crescendo: o que chega em breve já está incluído, sem pagar mais.",
+      "videos": "Vídeos",
+      "items": ["Pessoa com produto", "Mesmo roteiro, outra pessoa", "Anúncio animado", "Resenha", "Narração com demo", "Unboxing e demonstração"],
+      "hint": "Deslize para ver mais →",
+      "imagen": "Imagem que vende",
+      "imagenP": "Uma só imagem que para o scroll e vende. Perfeita para testar ideias rápido e barato.",
+      "carrusel": "Carrossel",
+      "carruselP": "Uma história que se desliza: cada imagem leva à próxima até a compra."
+    },
+    "ba": {
+      "eb": "Antes e depois",
+      "h2": "O mesmo anúncio, *antes e depois da edição.*",
+      "antes": "Sem edição · 40 s",
+      "antesP": "Clipes soltos da IA, sem legendas nem ritmo.",
+      "metodo": "Com o método",
+      "despues": "Editado · 27 s",
+      "despuesP": "Cortes, legendas, som e música. Pronto para vender.",
+      "antesAria": "O anúncio sem edição",
+      "despuesAria": "O mesmo anúncio, editado"
+    },
+    "paraTi": {
+      "eb": "Você se vê aqui?",
+      "h2": "É para você se *você se reconhece em alguma.*",
+      "items": [
+        { "h": "Você tem uma loja online ou vende pelo Instagram", "p": "Faça seus próprios anúncios sem pagar agência nem criadores de conteúdo." },
+        { "h": "Você trabalha como social media ou tem uma agência pequena", "p": "Some um serviço novo para os clientes que você já tem." },
+        { "h": "Você quer vender para negócios da sua cidade", "p": "Restaurantes, clínicas, imobiliárias e academias precisam de anúncios todo mês." },
+        { "h": "Você vende cursos ou produtos digitais", "p": "Crie os anúncios do que você já vende." },
+        { "h": "Você trabalha com marketing em uma empresa", "p": "Torne-se a pessoa que sabe fazer anúncios com IA e cresça no seu trabalho." },
+        { "h": "Você busca uma renda extra em casa", "p": "No seu próprio horário, no seu ritmo." }
+      ]
+    },
+    "perseguir": {
+      "eb": "Vender sem correr atrás de ninguém",
+      "h2": "Aqui você não corre atrás de clientes. *Você faz com que eles cheguem até você.*",
+      "lead": "Te ensinamos a usar o conteúdo das suas redes para atrair visitas e pessoas que gostam do que você faz. Mas o nosso foco é outro: que você venda como vendem as marcas que crescem, com anúncios pagos que convertem.",
+      "olvida": "Esqueça",
+      "tachados": ["Bater de porta em porta e correr atrás de clientes", "Mandar mensagem para conhecidos para vender", "Postar todos os dias esperando que alguém compre"],
+      "panel": "Como vendem as marcas que crescem",
+      "sticker": "Clientes que chegam sozinhos",
+      "pasos": [{ "h": "Seu anúncio", "p": "atrai as pessoas certas." }, { "h": "Sua página de vendas", "p": "convence essas pessoas." }, { "h": "A venda", "p": "chega até você." }],
+      "cierre": "Um bom anúncio sozinho não basta: se a página não comunica bem, o cliente vai embora. Por isso você leva as duas coisas: aprende a criar anúncios que convertem e recebe uma página de vendas pronta."
+    },
+    "sistema": {
+      "eb": "O que ninguém mais te dá",
+      "h2": "Um produto que vale por si só. *E um caminho para vendê-lo.*",
+      "lead": "Muitos cursos com direito de revenda são comprados só pela ideia de ganhar dinheiro, e o que ensinam é superficial. Aqui você aprende duas habilidades de alto valor de verdade, e a revenda é o caminho que se soma por cima.",
+      "tipica": "Revenda típica: um curso superficial e \"venda isto\"",
+      "nuestra": "Estrategas IA: dois ofícios reais + o caminho + os agentes que montam tudo com você",
+      "c100": "de cada Acceso Creador que você vender",
+      "c50": "de cada Acceso Estratega que você vender",
+      "ruta": "Seu caminho de revenda, passo a passo",
+      "pasos": [
+        { "h": "Sua página de vendas, em 3 passos", "p": "Você não compra domínio nem desenha nada. Você a ativa pela academia: escolhe seu nome, sua paleta de cores e pronto para vender.", "orden": "“Ativar minha página” · 3 passos, sem código" },
+        { "h": "Seu medidor de vendas, em um minuto", "p": "Você cola o ID do seu Pixel da Meta na academia e sua página começa a medir quem a visita e quem clica para comprar.", "orden": "“Conectar meu Pixel” · copiar, colar e salvar" },
+        { "h": "Suas campanhas, montadas", "p": "Dani monta suas campanhas no Instagram e no Facebook com os anúncios que você já sabe criar.", "orden": "“Dani, monte minha campanha de lançamento.”" },
+        { "h": "Seu kit de marketing", "p": "Estratégias escritas de acordo com o seu momento, conteúdo para as suas redes e como conseguir suas vendas e seus clientes.", "orden": "“O que eu posto esta semana?”" },
+        { "h": "Medir e crescer", "p": "Você revisa seus números com Dani e decide qual anúncio impulsionar.", "orden": "“Qual anúncio eu impulsiono esta semana?”" }
+      ]
+    },
+    "editores": {
+      "eb": "Sem editores difíceis",
+      "h2": "Cria-se com IA. Edita-se com IA. *Você só dá as instruções.*",
+      "lead": "Você não vai passar meses aprendendo programas de edição. Você fala com seu agente como falaria com quem edita, e ele monta o anúncio: cortes, legendas, efeitos, som e música.",
+      "tachados": ["Adobe After Effects", "Premiere Pro", "CapCut", "Terminal e comandos", "Aparecer na câmera"],
+      "dificil": "O caminho difícil",
+      "dificilItems": ["Meses de tutoriais de After Effects, Premiere ou CapCut", "Pagar alguém para editar cada versão do anúncio", "Se gravar, conseguir atores ou montar um set", "Cada mudança pequena te custa horas"],
+      "con": "Com o Estrategas IA",
+      "conItems": ["Você escreve o que quer e seu agente cria", "Ariel, seu editor com IA, monta o vídeo final para você", "Pessoas criadas com IA: ninguém aparece na câmera", "Outra versão? Você pede em uma mensagem"],
+      "orden": "Ariel, aumente a música, corte o início para 2 segundos e coloque legendas [estilo da marca]."
+    },
+    "equipo": {
+      "eb": "Sua equipe de IA",
+      "h2": "Você não faz isso sem ajuda. *Você tem uma equipe que trabalha com você.*",
+      "hint": "Deslize para conhecer sua equipe →",
+      "lead": "Cada agente é especialista e foi treinado com o nosso método. Você fala com eles no seu idioma, como com alguém do seu time, e cada um faz a sua parte do anúncio.",
+      "dato": "Com a ideia clara, seu anúncio em",
+      "min": "min",
+      "datoP": "Depende de quanto você quer detalhar a edição.",
+      "agentes": [
+        { "n": "Alex", "rol": "Estratégia criativa", "p": "Você conta o que vende e ele encontra o que dizer para que comprem de você. Escreve o roteiro.", "orden": "“Me dê 3 ideias de venda para o meu creme.”" },
+        { "n": "Sam", "rol": "Direção de imagem", "p": "Cria a pessoa do seu anúncio, o produto e cada cena. Sem câmeras nem atores.", "orden": "“Crie a pessoa e as cenas deste roteiro.”" },
+        { "n": "Noa", "rol": "Direção de animação", "p": "Para anúncios sem pessoas: textos que se movem, telas e animação com o estilo da marca.", "orden": "“Faça animado, com as cores da minha marca.”" },
+        { "n": "Ariel", "rol": "Edição de vídeo", "p": "Junta tudo e monta o vídeo final: ritmo, legendas, efeitos, som e música.", "orden": "“Corte o início para 2 segundos.”" },
+        { "n": "Dani", "rol": "Especialista em campanhas", "p": "Sobe seus anúncios no Instagram e no Facebook, testa e te diz qual impulsionar.", "orden": "“Qual anúncio eu impulsiono esta semana?”" }
+      ],
+      "tag": "Acceso Estratega"
+    },
+    "costo": {
+      "eb": "Sem letras miúdas",
+      "h2": "O que você paga à parte, *a gente te conta desde já.*",
+      "lead": "Qualidade de agência sem pagar uma agência. Em cada aula mostramos quanto você vai gastar antes de gerar, para que nunca haja surpresas.",
+      "pills": ["Sem set", "Sem câmera", "Sem atores"],
+      "cuesta": "Um anúncio te custa",
+      "cifra": "5–7",
+      "usd": "USD",
+      "filas": [
+        { "k": "Créditos para imagens e vídeos com IA", "v": "5–7 USD por anúncio" },
+        { "k": "Vozes com IA", "v": "Incluídas ao criar no Google Flow" },
+        { "k": "Vozes para anúncios sem pessoas (ElevenLabs)", "v": "A partir de 5 USD por mês" },
+        { "k": "Sua equipe de agentes", "v": "Seu plano do Claude" }
+      ]
+    },
+    "todo": {
+      "eb": "Tudo o que você leva",
+      "h2": "Uma equipe completa, um ofício *e um negócio pronto para começar.*",
+      "lead": "Estratégia, direção de imagem, animação, edição e campanhas. Normalmente são cinco pessoas com salário. Aqui são a sua equipe de IA e já vêm incluídas (Dani, no Acceso Estratega).",
+      "creador": "Acceso Creador · criar",
+      "creadorItems": [
+        { "h": "Academia Acceso Creador completa", "p": "Do zero: vídeos com pessoas criadas com IA, anúncios animados, imagens que vendem e carrosséis. Mais formatos chegam em breve, incluídos." },
+        { "h": "Sua equipe de IA: Alex, Sam, Noa e Ariel", "p": "Estratégia, imagens, animação e edição. Trabalham para você, sem salário." },
+        { "h": "Edição sem tocar em uma tecla", "p": "Sem After Effects, Premiere nem CapCut." },
+        { "h": "Biblioteca de instruções prontas e catálogo de efeitos", "p": "Você copia, cola e adapta ao seu produto." },
+        { "h": "Bônus \"Olho de Diretor\"", "p": "Os erros que denunciam um anúncio feito com IA, e como evitá-los." },
+        { "h": "Bônus \"Seu primeiro cliente em 14 dias\"", "p": "Quanto cobrar e como conseguir seu primeiro cliente para começar a trabalhar como freelancer." },
+        { "h": "Portfólio de freelancer com seu nome", "p": "Ao se certificar, para mostrar aos seus clientes." },
+        { "h": "Certificado e comunidade", "p": "Aprenda junto com outras pessoas que estão criando." },
+        { "h": "Acesso vitalício e atualizações", "p": "Cada aula nova que sair é sua." }
+      ],
+      "estratega": "Acceso Estratega · criar e vender",
+      "estrategaItems": [
+        { "h": "Academia Acceso Creador completa", "p": "Tudo o que está à esquerda: você aprende a criar os anúncios que vendem." },
+        { "h": "Academia Estratega: 6 módulos", "p": "Venda com anúncios no Instagram e no Facebook. TikTok e Google, em breve." },
+        { "h": "Dani, seu especialista em campanhas com IA", "p": "Lança, mede e impulsiona suas campanhas com você." },
+        { "h": "Revenda o Acceso Creador: 100 % de cada venda", "p": "Com a página de vendas que te damos." },
+        { "h": "Revenda o Acceso Estratega: 50 % de cada venda", "p": "Com a mesma página, o caminho e os agentes." },
+        { "h": "Página de vendas pronta para usar", "p": "Um site assim te custaria de 125 até mais de 1.500 USD." },
+        { "h": "Caminho de revenda passo a passo", "p": "Página, medidor de vendas, campanhas e crescimento." },
+        { "h": "Bônus \"Banco de 60 ideias de venda\"", "p": "60 formas de apresentar um produto, e um guia para vender o Estrategas IA." },
+        { "h": "Kit de Marketing e \"Suas Vendas e Seus Clientes\"", "p": "Estratégias escritas de acordo com o seu momento." }
+      ],
+      "remate": "O Estratega traz todo o Creador, *e ainda te ensina a vender.*",
+      "remateP": "Os mesmos anúncios que você aprende a criar servem para vender o Estrategas IA. Por isso vale mais a pena: você recupera o valor com só 2 vendas do Acceso Creador."
+    },
+    "accesos": {
+      "h2": "Escolha seu *acesso.*",
+      "tira": "Tudo isso foi feito com o método.",
+      "tiraP": "Ver os anúncios de novo",
+      "creador": "Acceso Creador · criar",
+      "unico": "pagamento único",
+      "creadorLead": "Domine o ofício de criar anúncios com IA que vendem.",
+      "creadorItems": ["Academia Acceso Creador completa", "Equipe de IA: Alex, Sam, Noa e Ariel", "Bônus Olho de Diretor e Seu primeiro cliente em 14 dias", "Portfólio, certificado e comunidade", "Acesso vitalício e atualizações"],
+      "creadorNota": "Pensado para você recuperar o valor com seus primeiros clientes.",
+      "creadorCta": "Quero ser Creador",
+      "estratega": "Acceso Estratega · criar e vender",
+      "sello": "O mais completo",
+      "ahorro": "−{ahorro} de lançamento",
+      "solo": "Revenda: 100 % de cada Creador e 50 % de cada Estratega",
+      "despues": "Quando chegarmos aos 1.000 Estrategas, o preço sobe para {normal}.",
+      "soloPromo": "Desconto de {ahorro} só para os primeiros 1.000 Estrategas",
+      "estrategaItems": ["**Academia Acceso Creador completa**", "Academia Estratega: 6 módulos para vender", "Dani, seu especialista em campanhas", "Revenda o Creador: 100 % de cada venda", "Revenda o Estratega: 50 % de cada venda", "Página de vendas, caminho de revenda e Kit de Marketing", "Banco de 60 ideias de venda"],
+      "estrategaNota": "Você recupera o valor com só 2 vendas do Acceso Creador.",
+      "estrategaCta": "Quero ser Estratega",
+      "garantias": ["Pagamento único", "Acesso vitalício", "Atualizações incluídas"]
+    },
+    "faq": {
+      "h2": "Perguntas *frequentes*",
+      "items": [
+        { "q": "Preciso saber de IA, de edição ou de tecnologia?", "a": "Não. Você começa do zero. Se você sabe escrever uma mensagem de WhatsApp, consegue dar instruções para a sua equipe de IA." },
+        { "q": "Preciso aparecer na câmera?", "a": "Não. As pessoas dos seus anúncios você cria com IA." },
+        { "q": "Preciso aprender After Effects, Premiere ou CapCut?", "a": "Não. Os vídeos são criados e editados com IA. Você só dá as instruções." },
+        { "q": "O que eu vou saber criar?", "a": "Hoje: vídeos com pessoas criadas com IA, anúncios animados, imagens que vendem e carrosséis. Em breve, incluídos: resenhas e mais formatos." },
+        { "q": "Quanto tempo eu levo para fazer um anúncio?", "a": "Com a ideia clara, uns 30 minutos. Depende de quanto você quer detalhar a edição." },
+        { "q": "O que eu preciso pagar à parte?", "a": "Os créditos de IA (5 a 7 USD por anúncio), seu plano do Claude para os agentes e, se você faz anúncios sem pessoas, o ElevenLabs a partir de 5 USD por mês." },
+        { "q": "Em quais idiomas está?", "a": "Espanhol, inglês e português. É 100 % online e no seu ritmo." },
+        { "q": "E se a IA mudar?", "a": "Você leva as atualizações vitalícias: cada aula nova que sair é sua." },
+        { "q": "Qual é a diferença entre os dois acessos?", "a": "O Creador te ensina a criar anúncios. O Estratega inclui toda a Academia Creador e soma como vendê-los com anúncios no Instagram e no Facebook, mais o caminho para revender." },
+        { "q": "Como funciona a revenda?", "a": "Todos os Estrategas podem revender. Você vende o Acceso Creador com a página que te damos e fica com 100 %. Se vender o Acceso Estratega, fica com 50 %." }
+      ]
+    },
+    "cierre": {
+      "h2": "Aprenda dois ofícios. *Transforme-os no seu negócio.*",
+      "p": "Criar anúncios com IA e vendê-los. Para a sua marca, para os seus clientes ou revendendo o Estrategas IA."
+    },
+    "pie": { "idiomas": "ES · EN · PT", "copy": "© {year} Estrategas IA", "priv": "Privacidade", "terms": "Termos" },
+    "mcta": { "desde": "A partir de {creador}", "sub": "Pagamento único · vitalício" }
+  }
+}

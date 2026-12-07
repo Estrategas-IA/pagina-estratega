@@ -1,0 +1,63 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+
+/* Colores y letras de la marca Estrategas IA (los mismos de la página oficial). Los colores de TU página se eligen con
+   la paleta de estratega.config.ts, no acá. */
+:root {
+  /* Marca */
+  --burdeos: #4D0E12; --rubi: #6B0B0C;
+  /* Rubí vivo: solo para la Academia del panel (el degradado de la tarjeta «Tu academia completa» y del módulo que sigue). */
+  --rubi-vivo: #7A1418;
+  --celeste: #A5BCD6; --mantequilla: #F5EFC6;
+  --espresso: #231815; --espresso-profundo: #1C1311; --espresso-2: #2E201C;
+  --cacao: #4A2E27; --crema: #FBF7EE; --blanco: #FFFFFF;
+  /* Crema 2: el segundo fondo claro (alterna con Crema entre secciones). */
+  --crema-2: #F3EBDD;
+  /* Texto */
+  --texto-claro-2: #6B5A52; --texto-oscuro-2: #D9CFC4; --texto-oscuro-3: #BFB3A8;
+  /* Bordes */
+  --borde-claro: #E8DFCF; --borde-oscuro: #3A2621;
+  /* Tipografía: el sistema de letras de las piezas de la tienda de Whop (design/whop). Un rol, una letra; las familias
+     las carga next/font en app/layout.tsx (solo los pesos que se usan, subset latin, display swap).
+     - Display: titulares grandes y etiquetas/placas («ACCESO», «ANUNCIOS», «CON IA»). Inter Tight 900, mayúsculas,
+       cada palabra inclinada -8° y con goo. El aire entre letras crece cuando la letra es chica (placas).
+     - Serif: la frase destacada («que venden.», «Aprende, revende…»). Instrument Serif itálica 400.
+     - Texto: beneficios, botones, menú y todo el texto largo (lecciones, descripciones, formularios). Inter Tight.
+     - Mono: etiquetas chicas tipo «REC», «CAMPAÑA · META». JetBrains Mono 500, mayúsculas, aire ancho. */
+  --font-display: var(--font-inter-tight), "Inter Tight", sans-serif;
+  --peso-display: 900; --tracking-display: .05em; --tracking-display-xl: .01em; --tracking-placa: .07em; --inclinacion-display: -8deg;
+  --font-serif: var(--font-instrument-serif), "Instrument Serif", serif;
+  --peso-serif: 400; --tracking-serif: -.01em;
+  --font-texto: var(--font-inter-tight), "Inter Tight", sans-serif;
+  --peso-texto: 400; --peso-texto-fuerte: 700; --peso-titulo: 800; --peso-boton: 700; --tracking-titulo: -.01em;
+  --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", monospace;
+  --peso-mono: 500; --tracking-mono: .14em;
+  /* Formas */
+  --radio-boton: 999px; --radio-tarjeta: 24px;
+}
+
+:root {
+  /* Tokens de siempre (legales, páginas sueltas): ahora con los colores de la marca. */
+  --color-bg: var(--crema);
+  --color-primary: var(--espresso);
+  --color-secondary: var(--texto-claro-2);
+  --color-grid: var(--borde-claro);
+
+}
+
+/* data-theme lo fija el script de <head> (guardado; si no, el oscuro). */
+:root[data-theme='dark'] {
+  --color-bg: var(--espresso); --color-primary: var(--crema); --color-secondary: var(--texto-oscuro-2); --color-grid: var(--borde-oscuro);
+}
+
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-primary);
+  font-family: var(--font-texto);
+  /* Grid de fondo fino estilo Co-Star */
+  background-image:
+    linear-gradient(var(--color-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-grid) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
